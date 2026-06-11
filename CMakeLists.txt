@@ -25,7 +25,9 @@ add_subdirectory(resources)
 add_subdirectory(mreapi)
 add_subdirectory(run)
 add_subdirectory(mic)
+add_subdirectory(fix_fft)
 
 add_subdirectory(main)
+add_subdirectory(fft_demo)
 
 #Full api list: Audio Camera Call TCP File HTTP Sensor SIM_card Record SMS_person SMS_SP BitStream Contact LBS MMS ProMng SMSMng Video XML Sec SysStorage Payment BT PUSH UDP SysFile
